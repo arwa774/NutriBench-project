@@ -1,0 +1,5 @@
+huggingface_hub
+transformers
+accelerate
+bitsandbytes
+# torch: install the build for your GPU from https://pytorch.org
